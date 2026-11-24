@@ -245,7 +245,7 @@ header a img {
 		inset: var(--header-height) 0 0 0;
 		height: calc(100vh - var(--header-height));
 
-		padding-inline: 16px;
+		padding-inline: 1rem;
 		gap: 3rem;
 
 		background-color: var(--mainNavigationUlBackgroundColor);
