@@ -453,6 +453,7 @@ button {
 	overflow-wrap: break-word;
 
 	transition: all 250ms ease !important;
+	transition: color 0ms !important;
 }
 
 footer {
