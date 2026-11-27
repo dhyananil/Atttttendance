@@ -98,7 +98,7 @@ body {
 	margin: 0 auto;
 	padding-top: var(--header-height);
 
-	max-width: 67vw;
+	max-width: clamp(18.75rem, 7.333rem + 60.89vw, 80.4rem);
 	overflow-x: hidden;
 
 	background-color: var(--bodyBackgroundColor);
@@ -238,14 +238,14 @@ header a img {
 		flex-direction: column;
 
 		align-items: flex-start;
-		justify-content: center;
+		justify-content: flex-start;
 
 		position: absolute;
 
 		inset: var(--header-height) 0 0 0;
 		height: calc(100vh - var(--header-height));
 
-		padding-inline: 1rem;
+		padding: 3rem 0 0 1.5rem;
 		gap: 3rem;
 
 		background-color: var(--mainNavigationUlBackgroundColor);
