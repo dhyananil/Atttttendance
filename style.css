@@ -6,7 +6,7 @@
 	--headerBackgroundColor: #ffffff;
 	--headerBorderBackgroundColor: #dfdfdf;
 	--mainNavigationUlBackgroundColor: #202020;
-	--mainNavigationAColor: #dfdfdf;
+	--mainNavigationAColor: #202020;
 	--mainNavigationAFocusColor: #606060;
 	--buttonHoverBorder: #9f9f9f;
 	--buttonHoverColor: #202020;
@@ -179,8 +179,11 @@ header a img {
 }
 
 #mainNavigation a {
+	color: var(--mainNavigationAColor);
 	font-size: clamp(1.5rem, 1.367rem + 0.426vw, 1.75rem);
+
 	transition: all 250ms ease !important;
+	transition: color 0ms !important;
 }
 
 #themeButton {
@@ -198,7 +201,7 @@ header a img {
 	-webkit-tap-highlight-color: transparent;
 	height: 100%;
 
-	transition: all 200ms ease !important;
+	transition: all 250ms ease !important;
 }
 
 #menuButton {
@@ -270,10 +273,12 @@ header a img {
 		opacity: 0.7;
 	}
 
-	#mainNavigation a:hover,
-	#mainNavigation a:focus {
+	#mainNavigation a:hover {
 		color: var(--mainNavigationAFocusColor);
-		outline: none;
+	}
+
+	#mainNavigation a:focus-visible {
+		color: var(--mainNavigationAFocusColor);
 	}
 
 	#mainHeading:hover {
@@ -305,6 +310,7 @@ button {
 	background-color: var(--buttonBackgroundColor);
 
 	transition: all 250ms ease !important;
+	transition: color 0ms !important;
 	user-select: none;
 }
 
@@ -361,6 +367,7 @@ button {
 	border-radius: 8px;
 
 	transition: all 250ms ease !important;
+	transition: color 0ms !important;
 }
 
 .fieldGroup {
@@ -390,6 +397,7 @@ button {
 	background-color: var(--mainContentInputBackgroundColor);
 
 	transition: all 250ms ease !important;
+	transition: color 0ms !important;
 }
 
 #mainContent input:focus {
@@ -420,6 +428,8 @@ button {
 	color: var(--mainContentResetButtonColor);
 	background-color: var(--mainContentResetButtonBackgroundColor);
 	border: 1px solid var(--mainContentResetButtonBorder);
+
+	/* transition: color 0ms !important; */
 }
 
 #mainResult:empty {
