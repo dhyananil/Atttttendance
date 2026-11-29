@@ -22,8 +22,9 @@ function applyTheme(isDark) {
 
 	logoImage.src = isDark ? "images/png/darkTheme/logoMain.png" : "images/png/lightTheme/logoMain.png";
 	themeImage.src = isDark ? "images/png/darkTheme/themeButton.png" : "images/png/lightTheme/themeButton.png";
-	menuImage.src = isDark ? "images/png/darkTheme/menuOpen.png" : "images/png/lightTheme/menuOpen.png";
+	const isMenuOpen = navLinks.classList.contains("open");
 
+	menuImage.src = isDark ? `images/png/darkTheme/menu${isMenuOpen ? "Close" : "Open"}.png` : `images/png/lightTheme/menu${isMenuOpen ? "Close" : "Open"}.png`;
 	mainResult.style.color = getComputedStyle(document.documentElement).getPropertyValue("--mainResultStyle");
 }
 
@@ -134,17 +135,13 @@ resetButton.addEventListener("click", () => {
 });
 
 menuButton.addEventListener("click", () => {
-	const isDark = document.documentElement.dataset.theme === "dark";
-
 	navLinks.classList.toggle("open");
 
-	if (navLinks.classList.contains("open")) {
-		menuImage.src = isDark ? "images/png/darkTheme/menuClose.png" : "images/png/lightTheme/menuClose.png";
-		document.documentElement.style.overflowY = "hidden";
-	} else {
-		menuImage.src = isDark ? "images/png/darkTheme/menuOpen.png" : "images/png/lightTheme/menuOpen.png";
-		document.documentElement.style.overflowY = "";
-	}
+	const isMenuOpen = navLinks.classList.contains("open");
+
+	document.documentElement.style.overflowY = isMenuOpen ? "hidden" : "";
+
+	applyTheme(document.documentElement.dataset.theme === "dark");
 });
 
 themeButton.addEventListener("click", () => {
