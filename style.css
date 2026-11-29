@@ -6,7 +6,8 @@
 	--headerBackgroundColor: #ffffff;
 	--headerBorderBackgroundColor: #dfdfdf;
 	--mainNavigationUlBackgroundColor: #202020;
-	--mainNavigationAColor: #dfdfdf;
+	--mainNavigationAColor: #202020;
+	--mainNavigationAColorMediaQuery: #dfdfdf;
 	--mainNavigationAFocusColor: #606060;
 	--buttonHoverBorder: #9f9f9f;
 	--buttonHoverColor: #202020;
@@ -49,6 +50,7 @@
 	--headerBorderBackgroundColor: #202020;
 	--mainNavigationUlBackgroundColor: #202020;
 	--mainNavigationAColor: #dfdfdf;
+	--mainNavigationAColorMediaQuery: #dfdfdf;
 	--mainNavigationAFocusColor: #9f9f9f;
 	--buttonHoverBorder: #606060;
 	--buttonHoverColor: #dfdfdf;
@@ -233,7 +235,7 @@ header a img {
 
 	#mainNavigation a {
 		font-size: 2.5rem;
-		color: var(--mainNavigationAColor);
+		color: var(--mainNavigationAColorMediaQuery);
 	}
 
 	#mainNavigation ul.open {
