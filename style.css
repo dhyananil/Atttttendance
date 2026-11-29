@@ -294,6 +294,7 @@ header a img {
 	button:hover {
 		cursor: pointer;
 		border: 2px solid var(--buttonHoverBorder);
+
 		color: var(--buttonHoverColor);
 		background-color: var(--buttonHoverBackgroundColor);
 	}
