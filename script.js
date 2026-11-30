@@ -26,6 +26,17 @@ function applyTheme(isDark) {
 
 	menuImage.src = isDark ? `images/png/darkTheme/menu${isMenuOpen ? "Close" : "Open"}.png` : `images/png/lightTheme/menu${isMenuOpen ? "Close" : "Open"}.png`;
 	mainResult.style.color = getComputedStyle(document.documentElement).getPropertyValue("--mainResultStyle");
+
+	const root = document.documentElement;
+
+	root.classList.add("theme-changing");
+	root.setAttribute("data-theme", isDark ? "dark" : "light");
+
+	requestAnimationFrame(() => {
+		requestAnimationFrame(() => {
+			root.classList.remove("theme-changing");
+		});
+	});
 }
 
 applyTheme(colorScheme.matches);
