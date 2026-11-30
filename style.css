@@ -90,7 +90,6 @@ html {
 *::before,
 *::after {
 	box-sizing: border-box;
-	/* transition: color 0ms !important; */
 }
 
 body {
@@ -185,7 +184,6 @@ header a img {
 	font-size: clamp(1.5rem, 1.367rem + 0.426vw, 1.75rem);
 
 	transition: all 250ms ease;
-	/* transition: color 0ms !important; */
 }
 
 #themeButton {
@@ -313,7 +311,6 @@ button {
 	background-color: var(--buttonBackgroundColor);
 
 	transition: all 250ms ease;
-	/* transition: color 0ms !important; */
 	user-select: none;
 }
 
@@ -370,7 +367,6 @@ button {
 	border-radius: 8px;
 
 	transition: all 250ms ease;
-	/* transition: color 0ms !important; */
 }
 
 .fieldGroup {
@@ -400,7 +396,6 @@ button {
 	background-color: var(--mainContentInputBackgroundColor);
 
 	transition: all 250ms ease;
-	/* transition: color 0ms !important; */
 }
 
 #mainContent input:focus {
@@ -431,8 +426,6 @@ button {
 	color: var(--mainContentResetButtonColor);
 	background-color: var(--mainContentResetButtonBackgroundColor);
 	border: 1px solid var(--mainContentResetButtonBorder);
-
-	/* transition: color 0ms !important; */
 }
 
 #mainResult:empty {
@@ -456,7 +449,6 @@ button {
 	overflow-wrap: break-word;
 
 	transition: all 250ms ease;
-	/* transition: color 0ms !important; */
 }
 
 footer {
