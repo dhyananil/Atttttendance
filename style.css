@@ -90,7 +90,7 @@ html {
 *::before,
 *::after {
 	box-sizing: border-box;
-	transition: color 0ms !important;
+	/* transition: color 0ms !important; */
 }
 
 body {
@@ -159,7 +159,7 @@ header {
 
 header a img {
 	max-width: 3.25rem;
-	transition: all 250ms ease !important;
+	transition: all 250ms ease;
 }
 
 #mainNavigation {
@@ -177,15 +177,15 @@ header a img {
 	margin: 0;
 	padding: 0;
 
-	transition: all 250ms ease !important;
+	transition: all 250ms ease;
 }
 
 #mainNavigation a {
 	color: var(--mainNavigationAColor);
 	font-size: clamp(1.5rem, 1.367rem + 0.426vw, 1.75rem);
 
-	transition: all 250ms ease !important;
-	transition: color 0ms !important;
+	transition: all 250ms ease;
+	/* transition: color 0ms !important; */
 }
 
 #themeButton {
@@ -203,7 +203,7 @@ header a img {
 	-webkit-tap-highlight-color: transparent;
 	height: 100%;
 
-	transition: all 250ms ease !important;
+	transition: all 250ms ease;
 }
 
 #menuButton {
@@ -222,7 +222,7 @@ header a img {
 @media (max-width: 573px) {
 	#menuButton {
 		display: flex;
-		transition: all 250ms ease !important;
+		transition: all 250ms ease;
 	}
 
 	#menuButton img {
@@ -254,7 +254,7 @@ header a img {
 		gap: 3rem;
 
 		background-color: var(--mainNavigationUlBackgroundColor);
-		transition: all 250ms ease !important;
+		transition: all 250ms ease;
 	}
 	#mainPage {
 		min-height: calc(100vh - var(--header-height));
@@ -312,8 +312,8 @@ button {
 	color: var(--buttonColor);
 	background-color: var(--buttonBackgroundColor);
 
-	transition: all 250ms ease !important;
-	transition: color 0ms !important;
+	transition: all 250ms ease;
+	/* transition: color 0ms !important; */
 	user-select: none;
 }
 
@@ -369,8 +369,8 @@ button {
 	border: 1px solid var(--mainContentBorder);
 	border-radius: 8px;
 
-	transition: all 250ms ease !important;
-	transition: color 0ms !important;
+	transition: all 250ms ease;
+	/* transition: color 0ms !important; */
 }
 
 .fieldGroup {
@@ -399,8 +399,8 @@ button {
 	color: var(--mainContentInputColor);
 	background-color: var(--mainContentInputBackgroundColor);
 
-	transition: all 250ms ease !important;
-	transition: color 0ms !important;
+	transition: all 250ms ease;
+	/* transition: color 0ms !important; */
 }
 
 #mainContent input:focus {
@@ -455,11 +455,15 @@ button {
 	word-break: break-word;
 	overflow-wrap: break-word;
 
-	transition: all 250ms ease !important;
-	transition: color 0ms !important;
+	transition: all 250ms ease;
+	/* transition: color 0ms !important; */
 }
 
 footer {
 	text-align: center;
 	color: var(--footerTextColor);
+}
+
+html.theme-changing * {
+	transition: none !important;
 }
